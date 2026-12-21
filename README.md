@@ -11,7 +11,7 @@ A stationary stream reaches its steady state within ~10⁷ documents and does no
 2× or 4× longer training. The advantage holds under five optimizer recipes, and forgetting is
 finite even without weight decay, scaling with the learning rate.
 
-This repository backs Part 1 of the Pokee Insights series: <POST URL>.
+This repository backs Part 1 of the [Pokee Insights](https://pokee.ai/insights) series.
 
 ![Facts stored versus flattening level, one panel per model size](figures/v4_fig_dose_response.png)
 
@@ -102,7 +102,7 @@ each fact its quota and then drops it forgets everything dropped.
 }
 ```
 
-`CITATION.cff` carries the same metadata. Zenodo DOI: <DOI pending>.
+[`CITATION.cff`](CITATION.cff) carries the same metadata.
 
 This world contains only arbitrary random facts: nothing here is about generalisation,
 reasoning or compressible structure. License: Apache 2.0.
